@@ -29,3 +29,5 @@ I build responsive websites and full-stack applications, with a focus on clear i
 ## Connect
 
 [Visit Codec Studio](https://codecstudio.xyz) · [Explore my repositories](https://github.com/emmax09?tab=repositories)
+
+Built with care ♥
