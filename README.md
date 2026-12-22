@@ -1,33 +1,41 @@
-# Codec Studio
+<p align="center">
+  <img src="./assets/codec.svg" width="100%" alt="Codec Studio · @emmax09 · Full-stack web developer">
+</p>
 
-**Web development · Product engineering · Digital experiences**
+<p align="center">
+  <a href="https://codecstudio.xyz"><img src="./assets/portfolio.svg" width="90" alt="Portfolio"></a>
+  <a href="https://github.com/emmax09?tab=repositories"><img src="./assets/repositories.svg" width="114" alt="Repositories"></a>
+  <a href="https://codecstudio.xyz/contact"><img src="./assets/contact.svg" width="85" alt="Contact"></a>
+</p>
 
-I build responsive websites and full-stack applications, with a focus on clear interfaces, maintainable code, and practical business workflows.
+I’m the developer behind **Codec Studio**. I design WordPress sites and build custom web apps, from the pages customers see to the tools teams use to manage bookings, events, and sales.
 
-## Featured projects
+## Selected projects
 
-| Project | What it covers |
-| --- | --- |
-| [Codec Studio Portfolio](https://github.com/emmax09/port) | A responsive portfolio and content management app built with React, TypeScript, and Express. |
-| [Salesmora](https://github.com/emmax09/salesmora) | A multi-tenant platform for customer conversations, sales workflows, and business operations. |
-| [MaxForm Pro](https://github.com/emmax09/maxform-pro) | A workspace for forms, events, ticketing, payments, and customer management. |
+### [MaxForm Pro](https://github.com/emmax09/maxform-pro)
 
-## Technologies
+Event organizers can collect registrations, take payments, and issue tickets. The [check-in screen](https://github.com/emmax09/maxform-pro/blob/main/src/pages/PublicTicketValidator.tsx) lets staff enter a ticket number if the camera is unavailable.
 
-- **Frontend** — React, Next.js, TypeScript, JavaScript, HTML, CSS, Tailwind CSS
-- **Backend** — Node.js, Express, Python, FastAPI
-- **Data** — PostgreSQL, SQLite, Redis
-- **Tools** — Git, GitHub Actions, Docker, Vite
+### [Salesmora](https://github.com/emmax09/salesmora)
 
-## Focus areas
+I’m building a workspace for sales teams to manage customer conversations and follow-ups. The [permissions model](https://github.com/emmax09/salesmora/blob/main/backend/app/permissions.py) defines who can invite teammates, assign roles, and manage each organization.
 
-- Responsive, accessible web interfaces
-- Full-stack applications and API integrations
-- WordPress and custom web development
-- Business tools and workflow automation
+### [Codec Studio](https://github.com/emmax09/port)
 
-## Connect
+My portfolio has its own publishing tools. I built a [visual editor](https://github.com/emmax09/port/blob/main/src/VisualContentBuilder.tsx) so I can arrange text, images, and video without editing the site’s code.
 
-[Visit Codec Studio](https://codecstudio.xyz) · [Explore my repositories](https://github.com/emmax09?tab=repositories)
+## Tech stack
 
-Built with care ♥
+**Frontend** &nbsp; `TypeScript` `React` `Next.js` `Tailwind CSS`
+
+**Backend** &nbsp; `Node.js` `Express` `Python` `FastAPI`
+
+**Data** &nbsp; `PostgreSQL` `Redis` `SQLite`
+
+**Tools** &nbsp; `Docker` `GitHub Actions` `Vite` `WordPress`
+
+---
+
+<p align="center">
+  <strong>Have a project in mind?</strong> &nbsp; <a href="https://codecstudio.xyz/contact">Get in touch ↗</a> &nbsp; ♥
+</p>
